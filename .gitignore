@@ -1,0 +1,11 @@
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+outputs/
+run_logs/
+__pycache__/
+.env
+*.csv
+*.tar*
+*.zip
